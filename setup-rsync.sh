@@ -10,7 +10,7 @@
 # === Variables ===
 RSYNC_SCRIPT="/opt/scripts/god-rsync-backup.sh"
 LOG_DIR="/var/log/rsync_backup"
-CRON_JOB="02 20 * * * $RSYNC_SCRIPT >> $LOG_DIR/output_\$(date +\\%Y\\%m\\%d).log 2>> $LOG_DIR/error_\$(date +\\%Y\\%m\\%d).log"
+CRON_JOB="30 12,23 * * * $RSYNC_SCRIPT >> $LOG_DIR/output_\$(date +\\%Y\\%m\\%d).log 2>> $LOG_DIR/error_\$(date +\\%Y\\%m\\%d).log"
 
 # === Step 0: Root check ===
 if [ "$EUID" -ne 0 ]; then
